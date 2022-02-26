@@ -1,1 +1,2 @@
-Welcome to the eDukaan wiki!
+Welcome to eDukaan wiki!
+This is more for internal docs. 
